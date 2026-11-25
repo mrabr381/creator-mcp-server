@@ -8,6 +8,8 @@
 
 ![Creator MCP Server — give your AI assistant five real creator tools, no guessing](assets/hero.svg)
 
+[![GitHub stars](https://img.shields.io/github/stars/mrabr381/creator-mcp-server?style=social)](https://github.com/mrabr381/creator-mcp-server) [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/muhammadabubakar)
+
 **Give your AI assistant five real creator tools — no guessing, no invented numbers.** YouTube outlier research, transcript repurposing, title ideas, single-page SEO + GEO audit, and AI-search brand checks, as one MCP server for Claude Code, Claude Desktop, Cursor or Codex. Every number comes from a real API response, a real page fetch, or a clearly labelled sample fixture.
 
 ## Install in one command
