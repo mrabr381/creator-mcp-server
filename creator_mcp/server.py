@@ -18,6 +18,7 @@ import os
 from pathlib import Path
 
 from mcp.server.mcpserver import MCPServer
+from mcp.types import ToolAnnotations
 
 from . import __version__
 from .geo import GeoError, check_brand
@@ -52,7 +53,14 @@ def _fail(message: str) -> str:
     return json.dumps({"ok": False, "error": message}, indent=2)
 
 
-@mcp.tool()
+@mcp.tool(
+    annotations=ToolAnnotations(
+        read_only_hint=True,
+        destructive_hint=False,
+        idempotent_hint=True,
+        open_world_hint=True,
+    )
+)
 def youtube_outlier_search(
     channel: str,
     max_videos: int = 25,
@@ -92,7 +100,14 @@ def youtube_outlier_search(
         return _fail(str(exc))
 
 
-@mcp.tool()
+@mcp.tool(
+    annotations=ToolAnnotations(
+        read_only_hint=True,
+        destructive_hint=False,
+        idempotent_hint=True,
+        open_world_hint=False,
+    )
+)
 def repurpose_transcript(
     transcript: str,
     outputs: list[str] | None = None,
@@ -122,7 +137,14 @@ def repurpose_transcript(
         return _fail(str(exc))
 
 
-@mcp.tool()
+@mcp.tool(
+    annotations=ToolAnnotations(
+        read_only_hint=True,
+        destructive_hint=False,
+        idempotent_hint=True,
+        open_world_hint=False,
+    )
+)
 def title_ideas(
     topic: str,
     keywords: list[str] | None = None,
@@ -142,7 +164,14 @@ def title_ideas(
         return _fail(str(exc))
 
 
-@mcp.tool()
+@mcp.tool(
+    annotations=ToolAnnotations(
+        read_only_hint=True,
+        destructive_hint=False,
+        idempotent_hint=True,
+        open_world_hint=True,
+    )
+)
 def seo_audit_page(url: str) -> str:
     """Audit one web page for SEO + AI-search (GEO) readiness.
 
@@ -159,7 +188,14 @@ def seo_audit_page(url: str) -> str:
         return _fail(str(exc))
 
 
-@mcp.tool()
+@mcp.tool(
+    annotations=ToolAnnotations(
+        read_only_hint=True,
+        destructive_hint=False,
+        idempotent_hint=True,
+        open_world_hint=True,
+    )
+)
 def geo_brand_check(
     brand: str,
     prompts: list[str] | None = None,

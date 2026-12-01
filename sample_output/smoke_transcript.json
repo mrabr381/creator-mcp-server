@@ -16,8 +16,8 @@
         "title": "The Tower of London's Lost Princes — What Really Happened?",
         "views": 62400,
         "outlier_score": 4.86,
-        "velocity_per_day": 95.1,
-        "days_old": 656,
+        "velocity_per_day": 93.6,
+        "days_old": 667,
         "url": "https://www.youtube.com/watch?v=smp01"
       },
       {
@@ -25,8 +25,8 @@
         "title": "Jack the Ripper: The Suspect Nobody Talks About",
         "views": 45800,
         "outlier_score": 3.56,
-        "velocity_per_day": 74.5,
-        "days_old": 615,
+        "velocity_per_day": 73.2,
+        "days_old": 626,
         "url": "https://www.youtube.com/watch?v=smp02"
       },
       {
@@ -34,8 +34,8 @@
         "title": "The Mystery of the Mary Celeste",
         "views": 38600,
         "outlier_score": 3.0,
-        "velocity_per_day": 70.8,
-        "days_old": 545,
+        "velocity_per_day": 69.4,
+        "days_old": 556,
         "url": "https://www.youtube.com/watch?v=smp05"
       },
       {
@@ -43,8 +43,8 @@
         "title": "7 Cursed Objects in British Museums",
         "views": 31200,
         "outlier_score": 2.43,
-        "velocity_per_day": 193.8,
-        "days_old": 161,
+        "velocity_per_day": 181.4,
+        "days_old": 172,
         "url": "https://www.youtube.com/watch?v=smp18"
       },
       {
@@ -52,8 +52,8 @@
         "title": "The Secret Tunnels Under London",
         "views": 27100,
         "outlier_score": 2.11,
-        "velocity_per_day": 80.4,
-        "days_old": 337,
+        "velocity_per_day": 77.7,
+        "days_old": 349,
         "url": "https://www.youtube.com/watch?v=smp12"
       }
     ],
@@ -63,14 +63,14 @@
         "title": "Who Killed Jill Dando?",
         "views": 22100,
         "outlier_score": 1.72,
-        "velocity_per_day": 44.8
+        "velocity_per_day": 43.8
       },
       {
         "video_id": "smp13",
         "title": "3 Unsolved Disappearances That Still Haunt Britain",
         "views": 19800,
         "outlier_score": 1.54,
-        "velocity_per_day": 65.3
+        "velocity_per_day": 63.1
       }
     ],
     "keywords": {
@@ -250,7 +250,7 @@
         "views": 4400,
         "published_at": "2026-11-06T17:00:00Z",
         "outlier_score": 0.34,
-        "velocity_per_day": 338.5
+        "velocity_per_day": 183.3
       },
       {
         "video_id": "smp23",
@@ -258,7 +258,7 @@
         "views": 7300,
         "published_at": "2026-10-24T15:00:00Z",
         "outlier_score": 0.57,
-        "velocity_per_day": 280.8
+        "velocity_per_day": 197.3
       },
       {
         "video_id": "smp22",
@@ -266,7 +266,7 @@
         "views": 17800,
         "published_at": "2026-10-04T19:00:00Z",
         "outlier_score": 1.39,
-        "velocity_per_day": 387.0
+        "velocity_per_day": 312.3
       },
       {
         "video_id": "smp21",
@@ -274,7 +274,7 @@
         "views": 5900,
         "published_at": "2026-09-14T12:00:00Z",
         "outlier_score": 0.46,
-        "velocity_per_day": 89.4
+        "velocity_per_day": 76.6
       },
       {
         "video_id": "smp20",
@@ -282,7 +282,7 @@
         "views": 10600,
         "published_at": "2026-08-18T10:00:00Z",
         "outlier_score": 0.82,
-        "velocity_per_day": 114.0
+        "velocity_per_day": 101.0
       },
       {
         "video_id": "smp19",
@@ -290,7 +290,7 @@
         "views": 9100,
         "published_at": "2026-07-08T18:00:00Z",
         "outlier_score": 0.71,
-        "velocity_per_day": 67.9
+        "velocity_per_day": 62.8
       },
       {
         "video_id": "smp18",
@@ -298,7 +298,7 @@
         "views": 31200,
         "published_at": "2026-06-11T16:00:00Z",
         "outlier_score": 2.43,
-        "velocity_per_day": 193.8
+        "velocity_per_day": 181.4
       },
       {
         "video_id": "smp17",
@@ -306,7 +306,7 @@
         "views": 14900,
         "published_at": "2026-05-08T14:00:00Z",
         "outlier_score": 1.16,
-        "velocity_per_day": 76.4
+        "velocity_per_day": 72.3
       },
       {
         "video_id": "smp16",
@@ -314,7 +314,7 @@
         "views": 12300,
         "published_at": "2026-04-18T17:00:00Z",
         "outlier_score": 0.96,
-        "velocity_per_day": 57.2
+        "velocity_per_day": 54.4
       },
       {
         "video_id": "smp15",
@@ -322,7 +322,7 @@
         "views": 6700,
         "published_at": "2026-03-01T15:00:00Z",
         "outlier_score": 0.52,
-        "velocity_per_day": 25.5
+        "velocity_per_day": 24.5
       },
       {
         "video_id": "smp14",
@@ -330,7 +330,7 @@
         "views": 8400,
         "published_at": "2026-02-09T19:00:00Z",
         "outlier_score": 0.65,
-        "velocity_per_day": 29.7
+        "velocity_per_day": 28.6
       },
       {
         "video_id": "smp13",
@@ -338,7 +338,7 @@
         "views": 19800,
         "published_at": "2026-01-20T12:00:00Z",
         "outlier_score": 1.54,
-        "velocity_per_day": 65.3
+        "velocity_per_day": 63.1
       },
       {
         "video_id": "smp12",
@@ -346,7 +346,7 @@
         "views": 27100,
         "published_at": "2025-12-17T10:00:00Z",
         "outlier_score": 2.11,
-        "velocity_per_day": 80.4
+        "velocity_per_day": 77.7
       },
       {
         "video_id": "smp11",
@@ -354,7 +354,7 @@
         "views": 9800,
         "published_at": "2025-11-27T18:00:00Z",
         "outlier_score": 0.76,
-        "velocity_per_day": 27.5
+        "velocity_per_day": 26.6
       },
       {
         "video_id": "smp10",
@@ -362,7 +362,7 @@
         "views": 13400,
         "published_at": "2025-10-10T16:00:00Z",
         "outlier_score": 1.04,
-        "velocity_per_day": 33.1
+        "velocity_per_day": 32.2
       },
       {
         "video_id": "smp09",
@@ -370,7 +370,7 @@
         "views": 18900,
         "published_at": "2025-08-30T14:00:00Z",
         "outlier_score": 1.47,
-        "velocity_per_day": 42.4
+        "velocity_per_day": 41.4
       },
       {
         "video_id": "smp08",
@@ -378,7 +378,7 @@
         "views": 7800,
         "published_at": "2025-08-04T17:00:00Z",
         "outlier_score": 0.61,
-        "velocity_per_day": 16.5
+        "velocity_per_day": 16.1
       },
       {
         "video_id": "smp07",
@@ -386,7 +386,7 @@
         "views": 22100,
         "published_at": "2025-07-14T15:00:00Z",
         "outlier_score": 1.72,
-        "velocity_per_day": 44.8
+        "velocity_per_day": 43.8
       },
       {
         "video_id": "smp06",
@@ -394,7 +394,7 @@
         "views": 15300,
         "published_at": "2025-06-10T19:00:00Z",
         "outlier_score": 1.19,
-        "velocity_per_day": 29.0
+        "velocity_per_day": 28.4
       },
       {
         "video_id": "smp05",
@@ -402,7 +402,7 @@
         "views": 38600,
         "published_at": "2025-05-23T12:00:00Z",
         "outlier_score": 3.0,
-        "velocity_per_day": 70.8
+        "velocity_per_day": 69.4
       },
       {
         "video_id": "smp04",
@@ -410,7 +410,7 @@
         "views": 11400,
         "published_at": "2025-04-05T10:00:00Z",
         "outlier_score": 0.89,
-        "velocity_per_day": 19.2
+        "velocity_per_day": 18.8
       },
       {
         "video_id": "smp02",
@@ -418,7 +418,7 @@
         "views": 45800,
         "published_at": "2025-03-14T18:00:00Z",
         "outlier_score": 3.56,
-        "velocity_per_day": 74.5
+        "velocity_per_day": 73.2
       },
       {
         "video_id": "smp01",
@@ -426,7 +426,7 @@
         "views": 62400,
         "published_at": "2025-02-01T16:00:00Z",
         "outlier_score": 4.86,
-        "velocity_per_day": 95.1
+        "velocity_per_day": 93.6
       },
       {
         "video_id": "smp03",
@@ -434,7 +434,7 @@
         "views": 9200,
         "published_at": "2025-01-11T14:00:00Z",
         "outlier_score": 0.72,
-        "velocity_per_day": 13.6
+        "velocity_per_day": 13.4
       }
     ],
     "mode": "sample",
@@ -583,7 +583,7 @@
   },
   "seo_audit_page": {
     "ok": true,
-    "url": "http://127.0.0.1:40883/sample_page.html",
+    "url": "http://127.0.0.1:35047/sample_page.html",
     "score": 45,
     "grade": "D",
     "checks": [
